@@ -84,7 +84,7 @@ var WORDS = [
 { turkish: "Kapıyı kapatabilir misin?", dutch: "Kun je deur dichtdoen?", resultaat:0, boek:"gb1" },
 
 
-{ turkish: "Sabırsızlanıyorum.", dutch: "Ik kan niet wachten.", resultaat:0, boek:"gb2" }
+{ turkish: "Sabırsızlanıyorum.", dutch: "Ik kan niet wachten.", resultaat:0, boek:"gb2" },
 { turkish: "Yarın gelebilir misin?", dutch: "Kunnen jullie morgen komen?", resultaat:0, boek:"gb2" },
 { turkish: "Yarın gelebiliriz.", dutch: "Wij kunnen morgen komen.", resultaat:0, boek:"gb2" },
 { turkish: "Birlikte gidebilir miyiz?", dutch: "Kunnen we samen gaan?", resultaat:0, boek:"gb2" },
