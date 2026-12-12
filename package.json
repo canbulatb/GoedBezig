@@ -45,6 +45,9 @@
       "last 1 safari version"
     ]
   },
+  "overrides": {
+    "websocket-driver": "^0.8.3"
+  },
   "devDependencies": {
     "gh-pages": "^6.1.1"
   }
